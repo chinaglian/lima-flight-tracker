@@ -1,0 +1,10 @@
+{
+  "origin": "LIM",
+  "destination": "MAD",
+  "outbound_date": "",
+  "return_date": null,
+  "currency": "USD",
+  "max_stops": null,
+  "target_price": null,
+  "monthly_search_cap": 248
+}
